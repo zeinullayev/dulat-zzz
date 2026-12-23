@@ -1,0 +1,15 @@
+.small { font-size: 12px; color: var(--soft); }
+.extra { margin-top: 24px; }
+.extra h3 { font-size: 15px; margin: 22px 0 8px; color: var(--accent); }
+select { background: #0d1230; color: #fff; border: 1px solid var(--border); border-radius: 8px; padding: 7px; font-family: inherit; }
+.cmprow { margin: 12px 0; font-size: 13px; }
+.cmprow .bar { margin: 3px 0; }
+.qopt { display: block; width: 100%; text-align: left; margin: 8px 0; border-radius: 12px; }
+.qopt.good { background: #1f9d55; border-color: #1f9d55; color: #fff; }
+.qopt.bad { background: #c0392b; border-color: #c0392b; color: #fff; }
+.memgrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; max-width: 480px; margin: 14px auto; }
+.mcard { height: 78px; border-radius: 12px; border: 1px solid var(--border); background: rgba(255,255,255,0.08); color: #fff; font-family: inherit; font-size: 12px; cursor: pointer; }
+.mcard.open { color: #000; font-weight: 600; }
+.mcard.done { opacity: 0.45; }
+.mcard.bad { background: #c0392b; color: #fff; }
+#ac { width: 100%; max-width: 700px; border: 1px solid var(--border); border-radius: 12px; display: block; margin: 10px auto; cursor: crosshair; }

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ғарыш тарихы — Space Explorer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="sky"></canvas>
+  <nav>
+    <a href="index.html">Ғалам</a>
+    <a href="planets.html">Планеталар</a>
+    <a href="history.html" class="active">Ғарыш тарихы</a>
+  </nav>
+  <main>
+    <h1>Ғарыш тарихы</h1>
+    <p style="color:#85b7eb;margin-top:8px">Оқиғаны басып, толығырақ оқыңыз</p>
+    <div class="row" id="filters">
+      <button class="btn active" data-type="all">Барлығы</button>
+      <button class="btn" data-type="human">Адам ұшуы</button>
+      <button class="btn" data-type="probe">Аппараттар</button>
+    </div>
+    <div class="timeline" id="timeline"></div>
+  </main>
+  <footer>Space Explorer © 2026</footer>
+  <script src="script.js"></script>
+  <script src="history.js"></script>
+</body>
+</html>

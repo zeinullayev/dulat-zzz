@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="kk>
+<head>
+    <meta charset="UTF-8>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space Explorer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="sky"></canvas>
+    <nav>
+        <a href="index.html">Космос</a>
+        <a href="planets.html" class="active">Планеталар</a>
+        <a href="history.html">История Космоса</a>
+    </nav>
+    <main>
+        <h1>Планеталар</h1>
+        <p style="color:#85b7eb;margin-top:8px;"> Выберите Планету либо выбирайте планету с помощью < > </p>
+        <div class="row" id="buttons"></div>
+        <div class="card planet-card">
+            <div class=""ball-box">
+                <div class="ball" id="planet-ball"></div>
+        </div>
+        <div>
+            <h2 id="pName"></h2>
+            <p id="pType" style="color:#85b7eb;font-size:13px"></p>
+            <div class="info" id="pInfo"></div>
+            <small style="color:#85b7eb">Диаметр по сравнению с Юпитером</small>
+            <div class="bar"><div id="pBar"></div></div>
+            <p style="font-size:13px"> Ваш вес: <input type="number" id="weight" value="50" min="1"> кг → на этой планете: <b id="pWeight"></b></p>
+            <p id="pFact" style="margin-top:14px;font-size:14px;color:#b5d4f4"></p>
+        </div>
+    </main>
+    <footer>Space Explorer 2026</footer>
+    <script src="planets.js"></script>
+    <script src="planets.js"></script>
+</body>
+</html>
